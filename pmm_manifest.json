@@ -55,6 +55,20 @@
       "targets": "both",
       "type": "mod",
       "version": "2.3"
+    },
+    {
+      "author": "dekamaru",
+      "description": "Health bars over enemies, damage numbers on every hit, and the Prince's damage and healing. Requires an OpenJade build newer than 1.1.1.",
+      "file": "HPBarsDamage.jtmod",
+      "game": "WW",
+      "id": "hp-bars-damage",
+      "image": "images/hp-bars-damage.png",
+      "name": "HP Bars + Damage",
+      "sha256": "1fe9adeec38af9da4f049fdca1b3b84c5d43bb87aa59a04c8adbe474eb7bd62c",
+      "size": 62360,
+      "targets": "openjade",
+      "type": "mod",
+      "version": "1.0"
     }
   ],
   "schema_version": 1
