@@ -30,6 +30,19 @@
     },
     {
       "author": "dekamaru",
+      "description": "Tap the weapon button (C by default) to draw or sheathe your weapon. Outside combat, wall jumps no longer target enemies. Hold for 0.3 seconds to throw a secondary weapon. The Dark Prince keeps his usual chain controls.",
+      "file": "WeaponToggle-T2T.jtmod",
+      "game": "T2T",
+      "id": "weapon-toggle-t2t",
+      "name": "Weapon Toggle",
+      "sha256": "6219265a69c4057cbdaeaa4275b011546f398ce4bf815654cc212ed30e9d9e6e",
+      "size": 50565,
+      "targets": "openjade",
+      "type": "mod",
+      "version": "0.1"
+    },
+    {
+      "author": "dekamaru",
       "description": "Unlocks the original Prince of Persia game. To access it, break the wall in the area after the \"Above the Baths\" save point, or complete The Sands of Time.",
       "file": "UnlockPrinceOfPersia1.jtmod",
       "game": "SoT",
@@ -69,6 +82,19 @@
       "targets": "openjade",
       "type": "mod",
       "version": "1.0"
+    },
+    {
+      "author": "dekamaru",
+      "description": "Tap the weapon button (C by default) to draw or sheathe your weapon. Outside combat, wall jumps no longer target enemies. Hold for 0.3 seconds to throw a secondary weapon.",
+      "file": "WeaponToggle-WW.jtmod",
+      "game": "WW",
+      "id": "weapon-toggle-ww",
+      "name": "Weapon Toggle",
+      "sha256": "8c9f57ee78945981035c62bf06e2a9086fc9e2d7c58b0f8f077b85f2ef8385f6",
+      "size": 58086,
+      "targets": "openjade",
+      "type": "mod",
+      "version": "0.3"
     }
   ],
   "schema_version": 1
