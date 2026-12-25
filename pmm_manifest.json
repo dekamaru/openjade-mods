@@ -36,11 +36,11 @@
       "id": "weapon-toggle-t2t",
       "image": "images/weapon-toggle-t2t.png",
       "name": "Weapon Toggle",
-      "sha256": "6219265a69c4057cbdaeaa4275b011546f398ce4bf815654cc212ed30e9d9e6e",
-      "size": 50565,
+      "sha256": "36b549622fcd5d42aa5567354dd1f7f52d0e9372218177da1dd2c45f01fc34c1",
+      "size": 50549,
       "targets": "openjade",
       "type": "mod",
-      "version": "0.1"
+      "version": "0.1.1"
     },
     {
       "author": "dekamaru",
